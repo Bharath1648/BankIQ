@@ -1,0 +1,34 @@
+# IDE settings
+.vscode/
+.idea/
+.settings/
+.classpath
+.project
+.factorypath
+*.iml
+*.ipr
+*.iws
+
+# Build output and dependencies
+target/
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+*.log.*
+logs/
+
+# Local database and secret configuration
+/backend/src/main/resources/application-local.properties
+/backend/src/main/resources/application-local.yml
+/backend/src/main/resources/application-local.yaml
+/database/credentials.*
+/database/secrets/
+.my.cnf
+.mylogin.cnf
